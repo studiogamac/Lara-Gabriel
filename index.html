@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Lara + Gabriel</title>
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#0a0506">
+  <link rel="icon"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23d5101f' d='M12 21.5C5 16 1.5 12.3 1.5 8A5.7 5.7 0 0 1 12 5a5.7 5.7 0 0 1 10.5 3c0 4.3-3.5 8-10.5 13.5z'/%3E%3C/svg%3E">
+  <link rel="preload" href="fontes/abril-fatface.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fotos/WhatsApp Image 2026-12-22 at 19.30.17 (2).jpeg" as="image" fetchpriority="high">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+
+<body>
+  <main>
+    <!-- ===== CAPA: fundo desfocado + foto inteira + título, tudo dentro de uma tela ===== -->
+    <section class="capa">
+      <img class="capa-fundo" src="fotos/WhatsApp Image 2026-12-22 at 19.30.17 (2).jpeg" alt="" aria-hidden="true">
+      <button type="button" class="foto-capa foto-btn" data-arquivo="WhatsApp Image 2026-12-22 at 19.30.17 (2).jpeg"
+        aria-label="Ampliar foto: De gala">
+        <img src="fotos/WhatsApp Image 2026-12-22 at 19.30.17 (2).jpeg" width="1200" height="1600" fetchpriority="high"
+          alt="Lara de vestido verde e Gabriel de terno trocando olhares numa praça">
+      </button>
+      <div class="texto-capa">
+        <h1 aria-label="Lara e Gabriel">
+          <span>Lara</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 21.5C5 16 1.5 12.3 1.5 8A5.7 5.7 0 0 1 12 5a5.7 5.7 0 0 1 10.5 3c0 4.3-3.5 8-10.5 13.5z" />
+          </svg>
+          <span>Gabriel</span>
+        </h1>
+        <p class="subtitulo">Nossa história, nossos momentos</p>
+      </div>
+      <a class="rolar" href="#historia" aria-label="Ver nossa história">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" /></svg>
+      </a>
+    </section>
+
+    <!-- ===== FAIXA ===== -->
+    <section class="faixa" id="historia">
+      <h2>Nossa história</h2>
+      <p>Cada foto guarda um pedaço do caminho que construímos juntos.</p>
+      <nav class="indice" aria-label="Capítulos">
+        <a href="#nos-dois"><b>01</b> Nós dois</a>
+        <a href="#sonho"><b>02</b> Um sonho</a>
+        <a href="#familia"><b>03</b> Família</a>
+      </nav>
+    </section>
+
+    <!-- ===== CAPÍTULO 1 ===== -->
+    <section class="capitulo" id="nos-dois">
+      <header class="cabecalho revela">
+        <span class="num">01</span>
+        <h2>Nós dois</h2>
+        <p>Banco do carona, sol na janela e a melhor companhia.</p>
+      </header>
+      <div class="cards" data-secao="nos"></div>
+    </section>
+
+    <!-- ===== CAPÍTULO 2 ===== -->
+    <section class="capitulo" id="sonho">
+      <header class="cabecalho revela">
+        <span class="num">02</span>
+        <h2>Um sonho realizado</h2>
+        <p>Ele chegou para virar parte da história: cada quilômetro, uma lembrança nova.</p>
+      </header>
+      <div class="cards" data-secao="sonho"></div>
+      <h3 class="sub-titulo revela">Por onde ele já nos levou</h3>
+      <div class="mosaico" data-secao="caminho"></div>
+    </section>
+
+    <!-- ===== CAPÍTULO 3 / FINAL ===== -->
+    <section class="fim" id="familia">
+      <header class="cabecalho revela">
+        <span class="num">03</span>
+        <h2>Nosso maior amor</h2>
+        <p>O batizado da nossa pequena.</p>
+      </header>
+      <button type="button" class="fim-foto foto-btn revela" data-arquivo="WhatsApp Image 2026-12-22 at 19.30.17 (3).jpeg"
+        aria-label="Ampliar foto: Nosso maior amor">
+        <img src="fotos/WhatsApp Image 2026-12-22 at 19.30.17 (3).jpeg" width="1600" height="1066" loading="lazy"
+          alt="Lara e Gabriel na igreja segurando a filha sorridente de vestido branco no batizado">
+      </button>
+      <div class="fim-texto revela">
+        <h2>E a nossa história continua.</h2>
+        <p>Lara
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 21.5C5 16 1.5 12.3 1.5 8A5.7 5.7 0 0 1 12 5a5.7 5.7 0 0 1 10.5 3c0 4.3-3.5 8-10.5 13.5z" />
+          </svg>
+          Gabriel
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== VISUALIZADOR EM TELA CHEIA ===== -->
+  <dialog id="zoom" aria-label="Foto ampliada">
+    <div class="zoom-topo">
+      <span id="contador" aria-live="polite"></span>
+      <button id="fechar" type="button" aria-label="Fechar">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>
+      </button>
+    </div>
+    <figure class="zoom-conteudo">
+      <img id="grande" alt="">
+      <figcaption>
+        <strong id="titulo-zoom"></strong>
+        <span id="legenda-zoom"></span>
+      </figcaption>
+    </figure>
+    <div class="controles">
+      <button id="antes" type="button" aria-label="Foto anterior">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6" /></svg>
+      </button>
+      <button id="depois" type="button" aria-label="Próxima foto">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" /></svg>
+      </button>
+    </div>
+  </dialog>
+
+  <script>
+    {
+      /* ===== FOTOS E LEGENDAS (na ordem da história) =====
+         secao: capa | nos | sonho | caminho | familia
+         larg/alt: tamanho original da foto (evita "pulos" ao carregar) */
+      const FOTOS = [
+        {
+          secao: 'capa', larg: 1200, alt: 1600,
+          arquivo: 'WhatsApp Image 2026-12-22 at 19.30.17 (2).jpeg',
+          titulo: 'De gala',
+          legenda: 'Olhares que dizem tudo.'
+        },
+        {
+          secao: 'nos', larg: 900, alt: 1600,
+          arquivo: 'WhatsApp Image 2026-12-22 at 19.30.17.jpeg',
+          titulo: 'Joinha aprovado',
+          legenda: 'Cinto afivelado, óculos no topo da cabeça e a viagem começando.',
+          descricao: 'Selfie de Lara sorrindo no carro com Gabriel fazendo joinha ao volante'
+        },
+        {
+          secao: 'nos', larg: 900, alt: 1600,
+          arquivo: 'WhatsApp Image 2026-12-22 at 19.30.16 (2).jpeg',
+          titulo: 'Sol na janela',
+          legenda: 'Ele no volante, ela no sorriso.',
+          descricao: 'Selfie ensolarada de Lara sorrindo no carro enquanto Gabriel dirige de óculos escuros'
+        },
+        {
+          secao: 'sonho', larg: 1086, alt: 1448,
+          arquivo: 'WhatsApp Image 2026-12-22 at 19.30.15.jpeg',
+          titulo: 'O sonho',
+          legenda: 'Céu carregado, asfalto novo e um sonho estacionado bem ali.',
+          descricao: 'Carro branco sob céu nublado com a frase sobre sonhos realizados'
+        },
+        {
+          secao: 'caminho', larg: 1066, alt: 1600,
+          arquivo: 'WhatsApp Image 2026-12-22 at 19.30.16 (1).jpeg',
+          titulo: 'Hora dourada',
+          legenda: 'A luz do fim da tarde sabe exatamente onde bater.'
+        },
+        {
+          secao: 'caminho', larg: 1066, alt: 1600,
+          arquivo: 'WhatsApp Image 2026-12-22 at 19.30.16 (3).jpeg',
+          titulo: 'Pôr do sol',
+          legenda: 'O céu pintando o caminho de volta pra casa.'
+        },
+        {
+          secao: 'caminho', larg: 900, alt: 1600,
+          arquivo: 'WhatsApp Image 2026-12-22 at 19.30.16.jpeg',
+          titulo: 'Beira da lagoa',
+          legenda: 'Momentos leves de fim de tarde.'
+        },
+        {
+          secao: 'caminho', larg: 900, alt: 1600,
+          arquivo: 'WhatsApp Image 2026-12-22 at 19.30.15 (1).jpeg',
+          titulo: 'Sombra e céu azul',
+          legenda: 'Uma pausa debaixo das árvores.'
+        },
+        {
+          secao: 'caminho', larg: 1066, alt: 1600,
+          arquivo: 'WhatsApp Image 2026-12-22 at 19.30.15 (2).jpeg',
+          titulo: 'Cada detalhe',
+          legenda: 'É nos pequenos detalhes que tudo faz sentido.'
+        },
+        {
+          secao: 'caminho', larg: 900, alt: 1600,
+          arquivo: 'WhatsApp Image 2026-12-22 at 19.30.17 (1).jpeg',
+          titulo: 'Noites na cidade',
+          legenda: 'Cada rua também guarda uma lembrança.'
+        },
+        {
+          secao: 'familia', larg: 1600, alt: 1066,
+          arquivo: 'WhatsApp Image 2026-12-22 at 19.30.17 (3).jpeg',
+          titulo: 'Nosso maior amor',
+          legenda: 'O batizado da nossa pequena.'
+        }
+      ];
+      /* ==================================================== */
+
+      const $ = id => document.getElementById(id);
+      const src = arq => 'fotos/' + encodeURI(arq);
+      const textoAlt = f => f.descricao || `${f.titulo} — ${f.legenda}`;
+
+      /* Cards grandes: foto inteira + legenda cabem numa tela */
+      const card = f => `
+        <article class="card revela">
+          <figure>
+            <button type="button" class="foto-btn" data-arquivo="${f.arquivo}" aria-label="Ampliar foto: ${f.titulo}">
+              <img src="${src(f.arquivo)}" width="${f.larg}" height="${f.alt}" loading="lazy" decoding="async" alt="${textoAlt(f)}">
+            </button>
+            <figcaption>
+              <h3>${f.titulo}</h3>
+              <p>${f.legenda}</p>
+            </figcaption>
+          </figure>
+        </article>`;
+
+      /* Mosaico: miniaturas em grade, toque para ver inteira */
+      const tile = f => `
+        <figure class="tile revela">
+          <button type="button" class="foto-btn" data-arquivo="${f.arquivo}" aria-label="Ampliar foto: ${f.titulo}">
+            <img src="${src(f.arquivo)}" width="${f.larg}" height="${f.alt}" loading="lazy" decoding="async" alt="${textoAlt(f)}">
+          </button>
+          <figcaption>${f.titulo}</figcaption>
+        </figure>`;
+
+      document.querySelectorAll('[data-secao]').forEach(el => {
+        const lista = FOTOS.filter(f => f.secao === el.dataset.secao);
+        el.innerHTML = lista.map(el.classList.contains('mosaico') ? tile : card).join('');
+      });
+
+      /* Aparecer suavemente ao rolar */
+      const revelar = document.querySelectorAll('.revela');
+      if ('IntersectionObserver' in window) {
+        const io = new IntersectionObserver(entradas => entradas.forEach(e => {
+          if (e.isIntersecting) { e.target.classList.add('visivel'); io.unobserve(e.target); }
+        }), {rootMargin: '0px 0px -8% 0px'});
+        revelar.forEach(el => io.observe(el));
+      } else {
+        revelar.forEach(el => el.classList.add('visivel'));
+      }
+
+      /* ===== Visualizador ===== */
+      const zoom = $('zoom');
+      const grande = $('grande');
+      let atual = 0;
+
+      const mostra = i => {
+        atual = (i + FOTOS.length) % FOTOS.length;
+        const f = FOTOS[atual];
+        grande.src = src(f.arquivo);
+        grande.alt = textoAlt(f);
+        $('titulo-zoom').textContent = f.titulo;
+        $('legenda-zoom').textContent = f.legenda;
+        $('contador').textContent = `${atual + 1} / ${FOTOS.length}`;
+        /* pré-carrega as vizinhas para o deslize ser instantâneo */
+        [1, -1].forEach(d => { new Image().src = src(FOTOS[(atual + d + FOTOS.length) % FOTOS.length].arquivo); });
+      };
+
+      document.addEventListener('click', e => {
+        const b = e.target.closest('.foto-btn');
+        if (!b) return;
+        mostra(FOTOS.findIndex(f => f.arquivo === b.dataset.arquivo));
+        zoom.showModal();
+        document.body.style.overflow = 'hidden';
+      });
+
+      zoom.addEventListener('close', () => {
+        document.body.style.overflow = '';
+        grande.removeAttribute('src');
+      });
+
+      /* Toque fora da foto fecha */
+      zoom.addEventListener('click', e => {
+        if (e.target === zoom || e.target.classList.contains('zoom-conteudo')) zoom.close();
+      });
+
+      $('fechar').onclick = () => zoom.close();
+      $('antes').onclick = () => mostra(atual - 1);
+      $('depois').onclick = () => mostra(atual + 1);
+
+      zoom.addEventListener('keydown', e => {
+        if (e.key === 'ArrowLeft') mostra(atual - 1);
+        if (e.key === 'ArrowRight') mostra(atual + 1);
+      });
+
+      /* Deslizar para os lados troca de foto (ignora se estiver com zoom de pinça) */
+      let toque = null;
+      zoom.addEventListener('touchstart', e => {
+        toque = e.touches.length === 1 ? e.touches[0] : null;
+      }, {passive: true});
+
+      zoom.addEventListener('touchend', e => {
+        if (!toque || (window.visualViewport && visualViewport.scale > 1.05)) return;
+        const dx = e.changedTouches[0].clientX - toque.clientX;
+        const dy = e.changedTouches[0].clientY - toque.clientY;
+        if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.5) {
+          mostra(atual + (dx < 0 ? 1 : -1));
+        }
+        toque = null;
+      });
+    }
+  </script>
+</body>
+
+</html>
